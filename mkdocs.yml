@@ -54,5 +54,14 @@ nav:
       - Постмортем: postmortems/12-incident-review.md
       - Реестр техдолга: tech-debt/12-tech-debt-register.md
 
+  - Неделя 13 · Экономика и ёмкость: 13-economics-capacity.md
+  - Неделя 14 · Миграция:
+      - Migration Plan: 14-migration-plan.md
+      - ADR-010 · Замена табличного реестра: adr/ADR-010-legacy-register-migration.md
+  - Неделя 15 · Вывод из эксплуатации: 15-decommissioning-pack.md
+  - Неделя 16 · Архитектурная экспертиза:
+      - Architecture Dossier и протокол review: 16-architecture-review.md
+      - Value-to-Operations Matrix: 16-value-to-operations.md
+
 theme:
   name: mkdocs
